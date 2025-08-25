@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978858895030",
+    "project_id": "star-pizza-fb",
+    "storage_bucket": "star-pizza-fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978858895030:android:024693e87eec357b09e817",
+        "android_client_info": {
+          "package_name": "com.example.star_pizza_owner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2KnAMt6Zgcy-c8ZmvnJUwBlOlFnPg7ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
